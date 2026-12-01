@@ -46,7 +46,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@modelcontextprotocol/sdk": "1.32.0",
     "yaml": "^2.9.0",
     "zod": "4.4.3"
   },
@@ -70,6 +70,6 @@
     "mysql2": "3.22.3",
     "pg": "8.20.0",
     "typescript": "^5.4.0",
-    "vitest": "4.1.6"
+    "vitest": "4.1.11"
   }
 }
