@@ -46,9 +46,9 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
-    "yaml": "^2.9.0",
-    "zod": "4.4.3"
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "yaml": "^2.9.1",
+    "zod": "4.6.7"
   },
   "peerDependencies": {
     "mysql2": ">=3.0.0",
@@ -63,12 +63,12 @@
     }
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.15",
+    "@biomejs/biome": "2.6.9",
     "@types/node": "^20.0.0",
-    "@types/pg": "^8.0.0",
+    "@types/pg": "^8.23.1",
     "@vitest/coverage-v8": "4.1.6",
-    "mysql2": "3.22.3",
-    "pg": "8.20.0",
+    "mysql2": "3.24.6",
+    "pg": "8.23.1",
     "typescript": "^5.4.0",
     "vitest": "4.1.6"
   }
